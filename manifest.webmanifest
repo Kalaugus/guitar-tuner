@@ -1,6 +1,6 @@
 {
-  "name": "Guitar Tuner",
-  "short_name": "Tuner",
+  "name": "Needle – Guitar Tuner",
+  "short_name": "Needle",
   "description": "A fast, accurate guitar tuner that works offline.",
   "start_url": "./",
   "scope": "./",

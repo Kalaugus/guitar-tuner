@@ -1,8 +1,10 @@
-# Guitar Tuner
+# Needle
 
-A fast, accurate guitar tuner that runs in your browser and installs on your phone like an app.
+*A guitar tuner.*
 
-**Open it:** https://kalaugus.github.io/guitar-tuner/
+A fast, accurate tuner that runs in your browser and installs on your phone like an app.
+
+**Open it:** https://kalaugus.github.io/needle/
 
 - Auto-detects which string you're playing, or tap a string to lock it and hear a reference tone
 - Standard, Drop D, half/full step down, Drop C, DADGAD, Open G/D/E, plus a chromatic mode
